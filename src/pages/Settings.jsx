@@ -8,7 +8,7 @@ const Settings = () => {
 
   const handleSave = () => {
     alert("Settings saved!");
-    // Here you can also save data to backend or localStorage
+    
   };
 
   return (

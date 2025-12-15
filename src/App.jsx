@@ -58,7 +58,7 @@ export default function App() {
           </div>
         </aside>
 
-        {/* Main Content rendered by React Router */}
+        {/* Main Content*/}
         <Routes>
           <Route path="/" element={<Dashboard />} />
           <Route path="/dashboard" element={<Dashboard />} />
